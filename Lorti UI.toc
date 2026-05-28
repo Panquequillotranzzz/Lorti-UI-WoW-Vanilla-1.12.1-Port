@@ -1,0 +1,7 @@
+## Interface: 11200
+## Author: Lorti
+## Version: 1.6.4
+## Title: Lorti UI (Vanilla Port)
+## Notes: Darkens default UI frames and actionbars.
+
+Lorti UI.lua
