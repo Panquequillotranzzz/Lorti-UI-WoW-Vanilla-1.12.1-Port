@@ -11,3 +11,6 @@ A lightweight, clean, and elegant dark-border UI modification for **World of War
 1. Download this repository as a `.zip` file.
 2. Extract the contents and ensure the main folder is named exactly **`Lorti UI`**.
 3. Move the folder into your World of Warcraft directory: `World of Warcraft/Interface/AddOns/`
+
+## Credits
+Original addon by Lorti. Ported by me for Vanilla 1.12.1.
